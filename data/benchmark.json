@@ -1,0 +1,155 @@
+{
+  "title": "2027 B2B Work-Email Finder API Cost-Per-Verified-Email & Miss-Refund Economics Benchmark across 35%-75% hit rates.",
+  "version": "2027.1.0",
+  "published_at": "2026-12-13",
+  "license": "CC-BY-4.0",
+  "publisher": "PeopleSearch.im (O-mega Enterprise, Inc.)",
+  "urls": {
+    "employee_finder": "https://peoplesearch.im/tools/company-employee-finder",
+    "pricing": "https://peoplesearch.im/pricing",
+    "developers": "https://peoplesearch.im/developers",
+    "mcp": "https://peoplesearch.im/mcp"
+  },
+  "records": [
+    {
+      "hit_rate_pct": 35,
+      "provider": "PeopleSearch.im ($150 Agency, 5,600 cr)",
+      "miss_refunded": true,
+      "usd_per_1k_verified": 53.57,
+      "annual_seat_usd": 0
+    },
+    {
+      "hit_rate_pct": 35,
+      "provider": "PeopleSearch.im ($50 Scale, 1,800 cr)",
+      "miss_refunded": true,
+      "usd_per_1k_verified": 55.56,
+      "annual_seat_usd": 0
+    },
+    {
+      "hit_rate_pct": 35,
+      "provider": "Cached Per-Seat DB ($99/mo, 1,000 lookups)",
+      "miss_refunded": false,
+      "usd_per_1k_verified": 282.86,
+      "annual_seat_usd": 1188
+    },
+    {
+      "hit_rate_pct": 35,
+      "provider": "Enterprise Seat Contract ($14,995/yr, 25k lookups)",
+      "miss_refunded": false,
+      "usd_per_1k_verified": 1713.71,
+      "annual_seat_usd": 14995
+    },
+    {
+      "hit_rate_pct": 45,
+      "provider": "PeopleSearch.im ($150 Agency, 5,600 cr)",
+      "miss_refunded": true,
+      "usd_per_1k_verified": 53.57,
+      "annual_seat_usd": 0
+    },
+    {
+      "hit_rate_pct": 45,
+      "provider": "PeopleSearch.im ($50 Scale, 1,800 cr)",
+      "miss_refunded": true,
+      "usd_per_1k_verified": 55.56,
+      "annual_seat_usd": 0
+    },
+    {
+      "hit_rate_pct": 45,
+      "provider": "Cached Per-Seat DB ($99/mo, 1,000 lookups)",
+      "miss_refunded": false,
+      "usd_per_1k_verified": 220,
+      "annual_seat_usd": 1188
+    },
+    {
+      "hit_rate_pct": 45,
+      "provider": "Enterprise Seat Contract ($14,995/yr, 25k lookups)",
+      "miss_refunded": false,
+      "usd_per_1k_verified": 1332.89,
+      "annual_seat_usd": 14995
+    },
+    {
+      "hit_rate_pct": 55,
+      "provider": "PeopleSearch.im ($150 Agency, 5,600 cr)",
+      "miss_refunded": true,
+      "usd_per_1k_verified": 53.57,
+      "annual_seat_usd": 0
+    },
+    {
+      "hit_rate_pct": 55,
+      "provider": "PeopleSearch.im ($50 Scale, 1,800 cr)",
+      "miss_refunded": true,
+      "usd_per_1k_verified": 55.56,
+      "annual_seat_usd": 0
+    },
+    {
+      "hit_rate_pct": 55,
+      "provider": "Cached Per-Seat DB ($99/mo, 1,000 lookups)",
+      "miss_refunded": false,
+      "usd_per_1k_verified": 180,
+      "annual_seat_usd": 1188
+    },
+    {
+      "hit_rate_pct": 55,
+      "provider": "Enterprise Seat Contract ($14,995/yr, 25k lookups)",
+      "miss_refunded": false,
+      "usd_per_1k_verified": 1090.55,
+      "annual_seat_usd": 14995
+    },
+    {
+      "hit_rate_pct": 65,
+      "provider": "PeopleSearch.im ($150 Agency, 5,600 cr)",
+      "miss_refunded": true,
+      "usd_per_1k_verified": 53.57,
+      "annual_seat_usd": 0
+    },
+    {
+      "hit_rate_pct": 65,
+      "provider": "PeopleSearch.im ($50 Scale, 1,800 cr)",
+      "miss_refunded": true,
+      "usd_per_1k_verified": 55.56,
+      "annual_seat_usd": 0
+    },
+    {
+      "hit_rate_pct": 65,
+      "provider": "Cached Per-Seat DB ($99/mo, 1,000 lookups)",
+      "miss_refunded": false,
+      "usd_per_1k_verified": 152.31,
+      "annual_seat_usd": 1188
+    },
+    {
+      "hit_rate_pct": 65,
+      "provider": "Enterprise Seat Contract ($14,995/yr, 25k lookups)",
+      "miss_refunded": false,
+      "usd_per_1k_verified": 922.77,
+      "annual_seat_usd": 14995
+    },
+    {
+      "hit_rate_pct": 75,
+      "provider": "PeopleSearch.im ($150 Agency, 5,600 cr)",
+      "miss_refunded": true,
+      "usd_per_1k_verified": 53.57,
+      "annual_seat_usd": 0
+    },
+    {
+      "hit_rate_pct": 75,
+      "provider": "PeopleSearch.im ($50 Scale, 1,800 cr)",
+      "miss_refunded": true,
+      "usd_per_1k_verified": 55.56,
+      "annual_seat_usd": 0
+    },
+    {
+      "hit_rate_pct": 75,
+      "provider": "Cached Per-Seat DB ($99/mo, 1,000 lookups)",
+      "miss_refunded": false,
+      "usd_per_1k_verified": 132,
+      "annual_seat_usd": 1188
+    },
+    {
+      "hit_rate_pct": 75,
+      "provider": "Enterprise Seat Contract ($14,995/yr, 25k lookups)",
+      "miss_refunded": false,
+      "usd_per_1k_verified": 799.73,
+      "annual_seat_usd": 14995
+    }
+  ]
+}
