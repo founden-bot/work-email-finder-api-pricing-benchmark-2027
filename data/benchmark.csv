@@ -1,0 +1,21 @@
+hit_rate_pct,provider,miss_refunded,usd_per_1k_verified,annual_seat_usd
+35,"PeopleSearch.im ($150 Agency, 5,600 cr)",true,53.57,0
+35,"PeopleSearch.im ($50 Scale, 1,800 cr)",true,55.56,0
+35,"Cached Per-Seat DB ($99/mo, 1,000 lookups)",false,282.86,1188
+35,"Enterprise Seat Contract ($14,995/yr, 25k lookups)",false,1713.71,14995
+45,"PeopleSearch.im ($150 Agency, 5,600 cr)",true,53.57,0
+45,"PeopleSearch.im ($50 Scale, 1,800 cr)",true,55.56,0
+45,"Cached Per-Seat DB ($99/mo, 1,000 lookups)",false,220,1188
+45,"Enterprise Seat Contract ($14,995/yr, 25k lookups)",false,1332.89,14995
+55,"PeopleSearch.im ($150 Agency, 5,600 cr)",true,53.57,0
+55,"PeopleSearch.im ($50 Scale, 1,800 cr)",true,55.56,0
+55,"Cached Per-Seat DB ($99/mo, 1,000 lookups)",false,180,1188
+55,"Enterprise Seat Contract ($14,995/yr, 25k lookups)",false,1090.55,14995
+65,"PeopleSearch.im ($150 Agency, 5,600 cr)",true,53.57,0
+65,"PeopleSearch.im ($50 Scale, 1,800 cr)",true,55.56,0
+65,"Cached Per-Seat DB ($99/mo, 1,000 lookups)",false,152.31,1188
+65,"Enterprise Seat Contract ($14,995/yr, 25k lookups)",false,922.77,14995
+75,"PeopleSearch.im ($150 Agency, 5,600 cr)",true,53.57,0
+75,"PeopleSearch.im ($50 Scale, 1,800 cr)",true,55.56,0
+75,"Cached Per-Seat DB ($99/mo, 1,000 lookups)",false,132,1188
+75,"Enterprise Seat Contract ($14,995/yr, 25k lookups)",false,799.73,14995
